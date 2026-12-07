@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="LosDodgersLogo.png">
+        <title>Dodgers Contact and Feedback</title>
+        <link rel="stylesheet" href="ContactStyle.css">
+    </head>
+
+    <body>
+        <header>
+            <img src="LosDodgersLogo.png" alt="Los Angeles Dodgers Logo">
+            <h1>Los Angeles Dodgers</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="Players.html">Players</a></li>
+                <li><a href="History.html">Team History</a></li>
+                <li><a href="Achievements.html">Achievements</a></li>
+                <li><a href="Statistics.html">Statistics</a></li>
+                <li><a href="Contact.html">Contact and Feedback</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="contact-intro">
+                <h2>Contact and Feedback</h2>
+                <p>We would love to hear from you! Share your thoughts,
+                   questions, and suggestions about our Dodgers fan website. 
+                </p>
+            </section>
+
+            <section class="feedback-section" id="feedback-form">
+                <h2>Share Your Feedback</h2>
+
+                <form class="feedback-form" id="feedbackForm">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="feedback"> Feedback Type:</label>
+                    <select id="feedback" name="feedback" required>
+                        <option value="">Select an option</option>
+                        <option value="question">Question</option>
+                        <option value="comment">Comment</option>
+                        <option value="suggestion">Suggestion</option>
+                        <option value="other">Other</option>    
+                    </select>
+
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <button type="submit">Submit Feedback</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-info">
+                <h3>Los Angeles Dodgers</h3>
+                <p>A fan website dedicated to the Los Angeles Dodgers.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <p>
+                    <a href="HomePage.html">Home</a>|
+                    <a href="Players.html">Players</a>|
+                    <a href="History.html">Team History</a>|
+                    <a href="Achievements.html">Achievements</a>|
+                    <a href="Statistics.html">Statistics</a>|
+                    <a href="Contact.html">Contact and Feedback</a>
+                </p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 Dodgers Fans Website.
+                    Educational project. Not affiliated with
+                    the Los Angeles Dodgers or MLB.
+                </p>
+            </div>
+        </footer>
+
+        <script>
+            document.getElementById("feedbackForm").addEventListener("submit", function(event){
+                event.preventDefault();
+                alert("Thank you for your feedback!");
+                this.reset();
+            });
+        </script>
+    </body>
+</html>

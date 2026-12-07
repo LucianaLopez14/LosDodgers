@@ -1,0 +1,291 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family:Arial, sans-serif;
+    background-color: white;
+    color: #222;
+}
+
+header{
+    background-color: #005A9C;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+}
+
+header img{
+    width: 85px;
+    height: auto;
+    position: absolute;
+    left: 30px;
+}
+
+header h1{
+    font-size: 32px;
+    text-align: center;
+}
+
+nav{
+    background-color: #003B73;
+    padding: 20px 0;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+
+}
+
+nav ul li a{
+    color:white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 10px 5px;
+    position: relative;
+}
+
+nav ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: #005A9C;
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+.statistics-intro{
+    background-color: #F0F6FC;
+    text-align:center;
+    padding: 40px 20px;
+}
+
+.statistics-intro h2{
+    color:#005A9C;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.statistics-intro p{
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 auto;
+}
+
+.season-overview{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.season-overview h2{
+    color: #005A9C;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.season-overview p{
+    color: #333333;
+    font-size: 17px;
+}
+
+.stats-container{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.stat-card{
+    background-color:#FFFFFF;
+    width: 200px;
+    padding: 25px;
+    border-radius:12px;
+}
+
+.stat-card h3{
+    color:#005A9C;
+    font-size: 40px;
+    margin: 0;
+}
+
+.stat-card p{
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.batting-section{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.batting-section h2{
+    color:#005A9C;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.batting-section p{
+    color: #333333;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.table-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.stats-table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size:16px;
+}
+
+.stats-table thead{
+    background-color: #005A9C;
+    color:white;
+}
+
+.stats-table th,
+.stats-table td{
+    padding: 15px;
+    text-align: center;
+}
+
+.stats-table tbody tr{
+    background-color:#FFFFFF;
+}
+
+.stats-table tbody th{
+    color: #005A9C;
+}
+
+
+.pitching-section{
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.pitching-section h2{
+    color: #005A9C;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.pitching-section p{
+    color: #333333;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.stats-legend h3{
+    color: #005A9C;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.stats-legend p{
+    color:#333333;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.statistics-source{
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.statistics-source h3{
+    color:#005A9C;
+    font-size: 22px;
+}
+
+.statistics-source a{
+    color: #005A9C;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.statistics-source a:hover{
+    text-decoration: underline;
+}
+
+footer{
+    background-color: #003B73;
+    color:white;
+    padding: 35px 20px 15px;
+    text-align: center;
+}
+.footer-info{
+    margin-bottom:20px;
+}
+
+.footer-info h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer-info p{
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-links{
+    margin-bottom: 25px;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: #EF3E42;
+}
+
+.footer-bottom{
+    border-top: 1px solid #B8D4EC;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px){
+    header{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header img{
+        position: static;
+        width: 65px;
+    }
+
+    header h1{
+        font-size: 26px;
+        margin: 0;
+    }
+
+    .footer-links p{
+        line-height: 2;
+    }
+}
